@@ -3,6 +3,6 @@ data "aws_ami" "ami_info" {
 
   filter {
     name   = "image-id"
-    values = ["ami-0220d79f3f480ecf5"]
+    values = ["ami-0055977a6e828a4f4"]
   }
 }
